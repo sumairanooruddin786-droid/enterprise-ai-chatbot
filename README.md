@@ -2,7 +2,7 @@
 
 An AI assistant that answers customer questions for an online store, built with FastAPI and the Groq API.
 
-**Live demo:** ADD_VERCEL_LINK
+**Live demo:** https://enterprise-ai-chatbot-gamma.vercel.app
 
 ## 📌 Business Problem
 Companies receive thousands of customer queries daily. This chatbot answers common questions instantly and passes unknown cases to human support.
